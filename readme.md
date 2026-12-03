@@ -13,3 +13,5 @@ richiamare il modulo con la variabile get `force-git-discover`: www.example.com/
 - Enable extension
 - Regenerate autoloads
 - Clear ini and template cache
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
